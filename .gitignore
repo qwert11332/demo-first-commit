@@ -1,0 +1,9 @@
+﻿# Code Runner 临时文件
+tempCodeRunnerFile.*
+tempCodeRunnerFile.python
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
